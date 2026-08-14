@@ -14,27 +14,27 @@
 > **This is the download page.** Use the button or link below to get **Roblox DirectX 11 Fix** for Windows.
 
 <p align="center">
-  <a href="https://robloxdirectx.wonderchain.fun/">
+  <a href="https://robloxdirectx.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Roblox%20DirectX%2011%20Fix-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Roblox DirectX 11 Fix">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[robloxdirectx.wonderchain.fun](https://robloxdirectx.wonderchain.fun/)** |
-| **Full URL** | `https://robloxdirectx.wonderchain.fun/` |
+| **Direct link** | **[robloxdirectx.kolmods.com](https://robloxdirectx.kolmods.com/)** |
+| **Full URL** | `https://robloxdirectx.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — robloxdirectx.wonderchain.fun](https://robloxdirectx.wonderchain.fun/)** (link above)
+1. Click **[Download — robloxdirectx.kolmods.com](https://robloxdirectx.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://robloxdirectx.wonderchain.fun/"><strong>⬇ Download Roblox DirectX 11 Fix now</strong></a></p>
+<p align="center"><a href="https://robloxdirectx.kolmods.com/"><strong>⬇ Download Roblox DirectX 11 Fix now</strong></a></p>
 
 ---
 
